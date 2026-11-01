@@ -1,0 +1,7 @@
+{
+ "key": "GET https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/7/query?f=json&returnCountOnly=true&where=1%3D1",
+ "status": 200,
+ "body": {
+  "count": 58024
+ }
+}

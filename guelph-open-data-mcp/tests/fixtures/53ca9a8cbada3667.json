@@ -1,0 +1,22 @@
+{
+ "key": "GET https://explore.guelph.ca/api/search/v1/collections/all/items/9016985e1ce54c63858a8570742e1c5b?",
+ "status": 200,
+ "body": {
+  "id": "9016985e1ce54c63858a8570742e1c5b_23",
+  "properties": {
+   "title": "Sports Fields",
+   "type": "Feature Layer",
+   "snippet": null,
+   "description": null,
+   "tags": [
+    "Open Data",
+    "Open Data Catalogue",
+    "Community Services"
+   ],
+   "modified": 1727177295000,
+   "licenseInfo": "<a href='https://explore.guelph.ca/pages/open-data-license' target='_blank' rel='nofollow ugc noopener noreferrer'>Open Data License</a>",
+   "numViews": 7,
+   "url": "https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/23"
+  }
+ }
+}

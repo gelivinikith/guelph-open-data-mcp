@@ -1,0 +1,36 @@
+{
+ "key": "GET https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData2/FeatureServer/3?f=json",
+ "status": 200,
+ "body": {
+  "name": "Hydrants",
+  "geometryType": "esriGeometryPoint",
+  "maxRecordCount": 1000,
+  "fields": [
+   {
+    "name": "OBJECTID",
+    "type": "esriFieldTypeOID",
+    "alias": "OBJECTID"
+   },
+   {
+    "name": "HYDRANTID",
+    "type": "esriFieldTypeInteger",
+    "alias": "Hydrant ID"
+   },
+   {
+    "name": "LOCATIONID",
+    "type": "esriFieldTypeString",
+    "alias": "Location ID"
+   },
+   {
+    "name": "MODEL",
+    "type": "esriFieldTypeString",
+    "alias": "Model"
+   },
+   {
+    "name": "GlobalID",
+    "type": "esriFieldTypeGlobalID",
+    "alias": "GlobalID"
+   }
+  ]
+ }
+}

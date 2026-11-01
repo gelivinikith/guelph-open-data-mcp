@@ -1,0 +1,131 @@
+{
+ "key": "GET https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/23?f=json",
+ "status": 200,
+ "body": {
+  "name": "Sports Fields",
+  "geometryType": "esriGeometryPolygon",
+  "maxRecordCount": 100000,
+  "fields": [
+   {
+    "name": "OBJECTID",
+    "type": "esriFieldTypeOID",
+    "alias": "OBJECTID"
+   },
+   {
+    "name": "FieldName",
+    "type": "esriFieldTypeString",
+    "alias": "Field Name"
+   },
+   {
+    "name": "MaintenanceStd",
+    "type": "esriFieldTypeString",
+    "alias": "Field Maintenance Standard"
+   },
+   {
+    "name": "Type",
+    "type": "esriFieldTypeString",
+    "alias": "Type"
+   },
+   {
+    "name": "BookingCode",
+    "type": "esriFieldTypeString",
+    "alias": "Booking Code"
+   },
+   {
+    "name": "Surface1",
+    "type": "esriFieldTypeString",
+    "alias": "Primary Surface"
+   },
+   {
+    "name": "Surface2",
+    "type": "esriFieldTypeString",
+    "alias": "Secondary Surface"
+   },
+   {
+    "name": "Dugout",
+    "type": "esriFieldTypeString",
+    "alias": "Dugout"
+   },
+   {
+    "name": "Bullpen",
+    "type": "esriFieldTypeString",
+    "alias": "Bullpen"
+   },
+   {
+    "name": "Scoreboard",
+    "type": "esriFieldTypeString",
+    "alias": "Scoreboard"
+   },
+   {
+    "name": "BattingCages",
+    "type": "esriFieldTypeString",
+    "alias": "Batting Cages"
+   },
+   {
+    "name": "Lights",
+    "type": "esriFieldTypeString",
+    "alias": "Lights"
+   },
+   {
+    "name": "Seating",
+    "type": "esriFieldTypeString",
+    "alias": "Seating"
+   },
+   {
+    "name": "Irrigation",
+    "type": "esriFieldTypeString",
+    "alias": "Irrigation"
+   },
+   {
+    "name": "SubsurfaceDrainage",
+    "type": "esriFieldTypeString",
+    "alias": "Subsurface Drainage"
+   },
+   {
+    "name": "Status",
+    "type": "esriFieldTypeString",
+    "alias": "Status"
+   },
+   {
+    "name": "StatusDesc",
+    "type": "esriFieldTypeString",
+    "alias": "Status Description"
+   },
+   {
+    "name": "Ownership",
+    "type": "esriFieldTypeString",
+    "alias": "Ownership"
+   },
+   {
+    "name": "MaintainedBy",
+    "type": "esriFieldTypeString",
+    "alias": "Maintained By"
+   },
+   {
+    "name": "FieldID",
+    "type": "esriFieldTypeInteger",
+    "alias": "Field ID"
+   },
+   {
+    "name": "GlobalID",
+    "type": "esriFieldTypeGlobalID",
+    "alias": "GlobalID"
+   },
+   {
+    "name": "Shape__Area",
+    "type": "esriFieldTypeDouble",
+    "alias": "SHAPE.STArea()"
+   },
+   {
+    "name": "Shape__Length",
+    "type": "esriFieldTypeDouble",
+    "alias": "SHAPE.STLength()"
+   },
+   {
+    "name": "Park_AssetID",
+    "type": "esriFieldTypeString",
+    "alias": "Park_AssetID"
+   }
+  ]
+ }
+}

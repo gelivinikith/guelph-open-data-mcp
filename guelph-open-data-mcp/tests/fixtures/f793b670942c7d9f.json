@@ -1,0 +1,23 @@
+{
+ "key": "GET https://explore.guelph.ca/api/search/v1/collections/all/items/33521d6003a641c58e2e24ce5c4a9f02?",
+ "status": 200,
+ "body": {
+  "id": "33521d6003a641c58e2e24ce5c4a9f02_33",
+  "properties": {
+   "title": "Bus Stops",
+   "type": "Feature Layer",
+   "snippet": null,
+   "description": null,
+   "tags": [
+    "Open Data",
+    "Open Data Catalogue",
+    "Community Services",
+    "Transportation"
+   ],
+   "modified": 1727177200000,
+   "licenseInfo": "<a href='https://explore.guelph.ca/pages/open-data-license' target='_blank' rel='nofollow ugc noopener noreferrer'>Open Data License</a>",
+   "numViews": 18,
+   "url": "https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/33"
+  }
+ }
+}

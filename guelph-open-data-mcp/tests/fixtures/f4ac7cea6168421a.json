@@ -1,0 +1,61 @@
+{
+ "key": "GET https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/33?f=json",
+ "status": 200,
+ "body": {
+  "name": "Bus Stops",
+  "geometryType": "esriGeometryPoint",
+  "maxRecordCount": 100000,
+  "fields": [
+   {
+    "name": "OBJECTID",
+    "type": "esriFieldTypeOID",
+    "alias": "OBJECTID"
+   },
+   {
+    "name": "StopId",
+    "type": "esriFieldTypeDouble",
+    "alias": "StopId"
+   },
+   {
+    "name": "StopName",
+    "type": "esriFieldTypeString",
+    "alias": "StopName"
+   },
+   {
+    "name": "Lon",
+    "type": "esriFieldTypeDouble",
+    "alias": "Lon"
+   },
+   {
+    "name": "Lat",
+    "type": "esriFieldTypeDouble",
+    "alias": "Lat"
+   },
+   {
+    "name": "Conv",
+    "type": "esriFieldTypeString",
+    "alias": "Fixed route service?"
+   },
+   {
+    "name": "MonSat",
+    "type": "esriFieldTypeString",
+    "alias": "Monday to Saturday on-demand service?"
+   },
+   {
+    "name": "Sun",
+    "type": "esriFieldTypeString",
+    "alias": "Sunday on-demand service?"
+   },
+   {
+    "name": "Holiday",
+    "type": "esriFieldTypeString",
+    "alias": "Holiday on-demand service?"
+   },
+   {
+    "name": "On_demand_service",
+    "type": "esriFieldTypeString",
+    "alias": "On_demand_service"
+   }
+  ]
+ }
+}

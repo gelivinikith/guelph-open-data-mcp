@@ -1,0 +1,22 @@
+{
+ "key": "GET https://explore.guelph.ca/api/search/v1/collections/all/items/4bfd2201cc114ef4be910a3352454169?",
+ "status": 200,
+ "body": {
+  "id": "4bfd2201cc114ef4be910a3352454169_25",
+  "properties": {
+   "title": "Wildlife Gardens",
+   "type": "Feature Layer",
+   "snippet": null,
+   "description": null,
+   "tags": [
+    "Open Data",
+    "Open Data Catalogue",
+    "Community Services"
+   ],
+   "modified": 1727177279000,
+   "licenseInfo": "<a href='https://explore.guelph.ca/pages/open-data-license' target='_blank' rel='nofollow ugc noopener noreferrer'>Open Data License</a>",
+   "numViews": 1975,
+   "url": "https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/25"
+  }
+ }
+}

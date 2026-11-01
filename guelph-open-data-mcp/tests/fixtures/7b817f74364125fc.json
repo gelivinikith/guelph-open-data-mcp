@@ -1,0 +1,111 @@
+{
+ "key": "GET https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/7?f=json",
+ "status": 200,
+ "body": {
+  "name": "Trees",
+  "geometryType": "esriGeometryPoint",
+  "maxRecordCount": 100000,
+  "fields": [
+   {
+    "name": "OBJECTID",
+    "type": "esriFieldTypeOID",
+    "alias": "OBJECTID"
+   },
+   {
+    "name": "SPECIES",
+    "type": "esriFieldTypeString",
+    "alias": "SPECIES"
+   },
+   {
+    "name": "DBH",
+    "type": "esriFieldTypeInteger",
+    "alias": "DBH"
+   },
+   {
+    "name": "OWNER",
+    "type": "esriFieldTypeString",
+    "alias": "OWNER"
+   },
+   {
+    "name": "DT_PLANTED",
+    "type": "esriFieldTypeDate",
+    "alias": "DATE PLANTED"
+   },
+   {
+    "name": "STREETNO",
+    "type": "esriFieldTypeString",
+    "alias": "Closest Address House Number"
+   },
+   {
+    "name": "STREETNAME",
+    "type": "esriFieldTypeString",
+    "alias": "Closest Address Street"
+   },
+   {
+    "name": "STREET",
+    "type": "esriFieldTypeString",
+    "alias": "Closest Street"
+   },
+   {
+    "name": "TREE_STATUS",
+    "type": "esriFieldTypeString",
+    "alias": "Tree Status"
+   },
+   {
+    "name": "ASSET_ID",
+    "type": "esriFieldTypeString",
+    "alias": "Asset ID "
+   },
+   {
+    "name": "LOCATION_ID_DESCRIPTION",
+    "type": "esriFieldTypeString",
+    "alias": "Location Description "
+   },
+   {
+    "name": "UTM_X",
+    "type": "esriFieldTypeDouble",
+    "alias": "UTM X Coordinate "
+   },
+   {
+    "name": "UTM_Y",
+    "type": "esriFieldTypeDouble",
+    "alias": "UTM Y Coordinate "
+   },
+   {
+    "name": "LAT",
+    "type": "esriFieldTypeDouble",
+    "alias": "Latitude "
+   },
+   {
+    "name": "LONG",
+    "type": "esriFieldTypeDouble",
+    "alias": "Longitude "
+   },
+   {
+    "name": "SPECIES_ID",
+    "type": "esriFieldTypeInteger",
+    "alias": "SPECIES_ID"
+   },
+   {
+    "name": "GENUS",
+    "type": "esriFieldTypeString",
+    "alias": "GENUS"
+   },
+   {
+    "name": "SPECIES_SCIENTIFIC",
+    "type": "esriFieldTypeString",
+    "alias": "SPECIES_SCIENTIFIC"
+   },
+   {
+    "name": "SPECIES_COMMON",
+    "type": "esriFieldTypeString",
+    "alias": "SPECIES_COMMON"
+   },
+   {
+    "name": "GlobalID",
+    "type": "esriFieldTypeGlobalID",
+    "alias": "GlobalID"
+   }
+  ]
+ }
+}

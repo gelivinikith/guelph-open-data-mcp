@@ -1,0 +1,11 @@
+{
+ "key": "GET https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/25?f=json",
+ "status": 200,
+ "body": {
+  "error": {
+   "code": 404,
+   "message": "Layer not found",
+   "details": []
+  }
+ }
+}

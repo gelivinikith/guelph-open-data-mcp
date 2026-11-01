@@ -1,0 +1,32 @@
+{
+ "key": "GET https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/7/query?f=json&groupByFieldsForStatistics=OWNER&orderByFields=n+DESC&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&where=1%3D1",
+ "status": 200,
+ "body": {
+  "features": [
+   {
+    "attributes": {
+     "OWNER": "CITY",
+     "n": 32717
+    }
+   },
+   {
+    "attributes": {
+     "OWNER": "PRIVATE",
+     "n": 14744
+    }
+   },
+   {
+    "attributes": {
+     "OWNER": "BOUNDARY",
+     "n": 10326
+    }
+   },
+   {
+    "attributes": {
+     "OWNER": "UNKNOWN",
+     "n": 237
+    }
+   }
+  ]
+ }
+}

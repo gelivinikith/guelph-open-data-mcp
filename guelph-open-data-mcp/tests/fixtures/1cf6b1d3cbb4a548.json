@@ -1,0 +1,7 @@
+{
+ "key": "GET https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/23/query?f=json&returnCountOnly=true&where=Lights+%3D+%27Yes%27",
+ "status": 200,
+ "body": {
+  "count": 20
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "key": "GET https://explore.guelph.ca/api/search/v1/collections/all/items/20b0f47ee4ed421d90b78d91fc220c3e?",
+ "status": 200,
+ "body": {
+  "id": "20b0f47ee4ed421d90b78d91fc220c3e_7",
+  "properties": {
+   "title": "Trees",
+   "type": "Feature Layer",
+   "snippet": null,
+   "description": null,
+   "tags": [
+    "Open Data",
+    "Open Data Catalogue",
+    "Community Services",
+    "environment and nature",
+    "Trees"
+   ],
+   "modified": 1727177518000,
+   "licenseInfo": "<a href='https://explore.guelph.ca/pages/open-data-license' target='_blank' rel='nofollow ugc noopener noreferrer'>Open Data License</a>",
+   "numViews": 6203,
+   "url": "https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/7"
+  }
+ }
+}

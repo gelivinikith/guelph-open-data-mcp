@@ -1,0 +1,22 @@
+{
+ "key": "GET https://explore.guelph.ca/api/search/v1/collections/all/items/487caa7b670c4f8b95e77e338dc621fc?",
+ "status": 200,
+ "body": {
+  "id": "487caa7b670c4f8b95e77e338dc621fc_3",
+  "properties": {
+   "title": "Hydrants",
+   "type": "Feature Layer",
+   "snippet": null,
+   "description": null,
+   "tags": [
+    "Open Data",
+    "Open Data Catalogue",
+    "Infrastructure"
+   ],
+   "modified": 1727177057000,
+   "licenseInfo": "<a href='https://explore.guelph.ca/pages/open-data-license' target='_blank' rel='nofollow ugc noopener noreferrer'>Open Data License</a>",
+   "numViews": 7,
+   "url": "https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData2/FeatureServer/3"
+  }
+ }
+}

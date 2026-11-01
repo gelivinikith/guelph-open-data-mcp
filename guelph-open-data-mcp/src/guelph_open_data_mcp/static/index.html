@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask Guelph Data</title>
+<meta name="description" content="Ask plain-language questions about City of Guelph open data and Guelph Police calls for service.">
+<style>
+  :root { --ink:#1d2433; --muted:#5b6475; --line:#e3e6ec; --bg:#f7f8fa; --card:#fff; --accent:#0f5f8c; --accent-soft:#e7f1f7; --warn:#8a5a00; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+  header { background:var(--card); border-bottom:1px solid var(--line); }
+  .wrap { max-width:46rem; margin:0 auto; padding:0 1rem; }
+  header .wrap { padding-top:1.1rem; padding-bottom:1rem; }
+  h1 { font-size:1.35rem; margin:0; }
+  header p { margin:.2rem 0 0; color:var(--muted); font-size:.95rem; }
+  main .wrap { padding-top:1.2rem; padding-bottom:9rem; }
+  .intro { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1rem 1.1rem; }
+  .intro h2 { font-size:1rem; margin:0 0 .5rem; }
+  .chips { display:flex; flex-wrap:wrap; gap:.5rem; }
+  .chip { border:1px solid var(--line); background:var(--bg); color:var(--ink); border-radius:999px; padding:.4rem .8rem; font:inherit; font-size:.9rem; cursor:pointer; text-align:left; }
+  .chip:hover, .chip:focus-visible { border-color:var(--accent); background:var(--accent-soft); outline:none; }
+  .msg { margin:1rem 0; display:flex; }
+  .msg.user { justify-content:flex-end; }
+  .bubble { max-width:100%; padding:.75rem 1rem; border-radius:12px; overflow-wrap:anywhere; }
+  .user .bubble { background:var(--accent); color:#fff; max-width:85%; }
+  .bot .bubble { background:var(--card); border:1px solid var(--line); width:100%; }
+  .bubble p { margin:.4rem 0; } .bubble p:first-child { margin-top:0; } .bubble p:last-child { margin-bottom:0; }
+  .bubble ul, .bubble ol { margin:.4rem 0; padding-left:1.3rem; }
+  .bubble table { border-collapse:collapse; margin:.5rem 0; font-size:.92rem; display:block; overflow-x:auto; }
+  .bubble th, .bubble td { border:1px solid var(--line); padding:.3rem .55rem; text-align:left; }
+  .bubble th { background:var(--bg); }
+  .bubble a { color:var(--accent); }
+  .bubble code { background:var(--bg); padding:.05rem .3rem; border-radius:4px; font-size:.9em; }
+  .used { margin-top:.6rem; font-size:.8rem; color:var(--muted); }
+  .error .bubble { border-color:#f0c9c9; background:#fdf3f3; }
+  .thinking { color:var(--muted); font-style:italic; }
+  .dots::after { content:""; animation:dots 1.2s steps(4,end) infinite; }
+  @keyframes dots { 0%{content:""} 25%{content:"."} 50%{content:".."} 75%{content:"..."} }
+  form { position:fixed; left:0; right:0; bottom:0; background:var(--card); border-top:1px solid var(--line); }
+  form .wrap { display:flex; gap:.5rem; padding-top:.75rem; padding-bottom:.4rem; }
+  textarea { flex:1; resize:none; font:inherit; padding:.6rem .75rem; border:1px solid var(--line); border-radius:10px; min-height:2.8rem; max-height:8rem; }
+  textarea:focus { outline:2px solid var(--accent); outline-offset:-1px; border-color:transparent; }
+  button.send { background:var(--accent); color:#fff; border:0; border-radius:10px; padding:0 1.1rem; font:inherit; font-weight:600; cursor:pointer; }
+  button.send:disabled { opacity:.5; cursor:default; }
+  .fine { font-size:.78rem; color:var(--muted); padding-bottom:.6rem; }
+  .fine a { color:var(--muted); }
+  @media (prefers-reduced-motion: reduce) { .dots::after { animation:none; content:"..."; } }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Ask Guelph Data</h1>
+  <p>Plain-language answers from City of Guelph open data and Guelph Police calls for service.</p>
+</div></header>
+<main><div class="wrap" id="log" aria-live="polite">
+  <section class="intro" id="intro">
+    <h2>Try a question</h2>
+    <div class="chips">
+      <button class="chip" type="button">Which ward has the fewest bus stops per resident?</button>
+      <button class="chip" type="button">What are the most common city-owned tree species?</button>
+      <button class="chip" type="button">Which sports fields have lights?</button>
+      <button class="chip" type="button">When do police noise complaints peak?</button>
+      <button class="chip" type="button">How have police calls changed since 2014?</button>
+      <button class="chip" type="button">What datasets does Guelph publish about parks?</button>
+    </div>
+  </section>
+</div></main>
+<form id="ask"><div class="wrap">
+  <label for="q" style="position:absolute;left:-9999px">Your question</label>
+  <textarea id="q" rows="1" maxlength="600" placeholder="Ask about Guelph data..." required></textarea>
+  <button class="send" type="submit" id="send">Ask</button>
+</div>
+<div class="wrap fine">Unofficial project, not the City of Guelph or Guelph Police. Answers are AI-generated from live data and can be wrong; check the sources.
+  Questions are logged to improve the service. <a href="/about">About</a></div>
+</form>
+<script>
+const log = document.getElementById('log'), form = document.getElementById('ask'), q = document.getElementById('q'), send = document.getElementById('send');
+const history = [];
+const LABELS = { search_datasets:'catalog search', describe_dataset:'dataset details', query_dataset:'records', count_by_category:'counts', count_by_ward:'ward counts', police_calls_summary:'police data', police_call_types:'police call types' };
+
+function esc(s) { return s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function inline(s) {
+  return esc(s)
+    .replace(/`([^`]+)`/g, '<code>$1</code>')
+    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
+    .replace(/(^|[\s(])(https?:\/\/[^\s<)]+)/g, '$1<a href="$2" target="_blank" rel="noopener">$2</a>');
+}
+function md(text) {
+  const lines = text.replace(/\r/g, '').split('\n'); let html = '', i = 0;
+  while (i < lines.length) {
+    const l = lines[i];
+    if (/^\s*\|.*\|\s*$/.test(l) && i + 1 < lines.length && /^\s*\|[\s:|-]+\|\s*$/.test(lines[i + 1])) {
+      const row = r => r.trim().replace(/^\||\|$/g, '').split('|').map(c => c.trim());
+      html += '<table><thead><tr>' + row(l).map(c => '<th>' + inline(c) + '</th>').join('') + '</tr></thead><tbody>';
+      i += 2; while (i < lines.length && /^\s*\|.*\|\s*$/.test(lines[i])) { html += '<tr>' + row(lines[i]).map(c => '<td>' + inline(c) + '</td>').join('') + '</tr>'; i++; }
+      html += '</tbody></table>'; continue;
+    }
+    if (/^\s*[-*] /.test(l)) { html += '<ul>'; while (i < lines.length && /^\s*[-*] /.test(lines[i])) { html += '<li>' + inline(lines[i].replace(/^\s*[-*] /, '')) + '</li>'; i++; } html += '</ul>'; continue; }
+    if (/^\s*\d+\. /.test(l)) { html += '<ol>'; while (i < lines.length && /^\s*\d+\. /.test(lines[i])) { html += '<li>' + inline(lines[i].replace(/^\s*\d+\. /, '')) + '</li>'; i++; } html += '</ol>'; continue; }
+    const h = l.match(/^#{1,4}\s+(.*)/); if (h) { html += '<p><strong>' + inline(h[1]) + '</strong></p>'; i++; continue; }
+    if (l.trim()) { let p = l; i++; while (i < lines.length && lines[i].trim() && !/^\s*([-*] |\d+\. |\||#)/.test(lines[i])) { p += ' ' + lines[i]; i++; } html += '<p>' + inline(p) + '</p>'; continue; }
+    i++;
+  }
+  return html;
+}
+function add(role, html, extra) {
+  const intro = document.getElementById('intro'); if (intro) intro.remove();
+  const div = document.createElement('div'); div.className = 'msg ' + role + (extra ? ' ' + extra : '');
+  div.innerHTML = '<div class="bubble">' + html + '</div>'; log.appendChild(div);
+  div.scrollIntoView({ behavior: 'smooth', block: 'end' }); return div;
+}
+async function ask(text) {
+  text = text.trim(); if (!text || send.disabled) return;
+  add('user', esc(text)); history.push({ role: 'user', content: text });
+  q.value = ''; q.style.height = ''; send.disabled = true;
+  const wait = add('bot', '<span class="thinking">Looking up the data<span class="dots"></span></span>');
+  try {
+    const r = await fetch('/api/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: history }) });
+    const data = await r.json().catch(() => ({ error: 'Unexpected response.' }));
+    wait.remove();
+    if (!r.ok || data.error) { history.pop(); add('bot', esc(data.error || 'Something went wrong.'), 'error'); return; }
+    history.push({ role: 'assistant', content: data.answer });
+    const used = [...new Set((data.tools_used || []).map(t => LABELS[t] || t))];
+    add('bot', md(data.answer) + (used.length ? '<div class="used">Looked up: ' + esc(used.join(', ')) + '</div>' : ''));
+  } catch (e) { wait.remove(); history.pop(); add('bot', 'Could not reach the service. Check your connection and try again.', 'error'); }
+  finally { send.disabled = false; q.focus(); }
+}
+form.addEventListener('submit', e => { e.preventDefault(); ask(q.value); });
+q.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); ask(q.value); } });
+q.addEventListener('input', () => { q.style.height = ''; q.style.height = Math.min(q.scrollHeight, 128) + 'px'; });
+document.querySelectorAll('.chip').forEach(b => b.addEventListener('click', () => ask(b.textContent)));
+</script>
+</body>
+</html>

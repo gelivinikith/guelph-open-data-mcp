@@ -1,0 +1,88 @@
+{
+ "key": "GET https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/23/query?f=json&orderByFields=FieldName+ASC&outFields=FieldName%2CType%2CSurface1%2CLights&resultRecordCount=10&returnGeometry=false&where=Lights+%3D+%27Yes%27",
+ "status": 200,
+ "body": {
+  "features": [
+   {
+    "attributes": {
+     "FieldName": "CENTENNIAL PARK HARDBALL 8",
+     "Type": "HARDBALL",
+     "Surface1": "NATURAL TURF",
+     "Lights": "YES"
+    }
+   },
+   {
+    "attributes": {
+     "FieldName": "CENTENNIAL PARK THE BOWL",
+     "Type": "SR. SOCCER",
+     "Surface1": "NATURAL TURF",
+     "Lights": "YES"
+    }
+   },
+   {
+    "attributes": {
+     "FieldName": "EASTVIEW COMMUNITY PARK FOOTBALL 1",
+     "Type": "FOOTBALL",
+     "Surface1": "NATURAL TURF",
+     "Lights": "YES"
+    }
+   },
+   {
+    "attributes": {
+     "FieldName": "EASTVIEW COMMUNITY PARK FOOTBALL 2",
+     "Type": "FOOTBALL",
+     "Surface1": "NATURAL TURF",
+     "Lights": "YES"
+    }
+   },
+   {
+    "attributes": {
+     "FieldName": "EASTVIEW COMMUNITY PARK SOCCER 3",
+     "Type": "SR. SOCCER",
+     "Surface1": "NATURAL TURF",
+     "Lights": "YES"
+    }
+   },
+   {
+    "attributes": {
+     "FieldName": "EASTVIEW COMMUNITY PARK SOCCER 4",
+     "Type": "SR. SOCCER",
+     "Surface1": "NATURAL TURF",
+     "Lights": "YES"
+    }
+   },
+   {
+    "attributes": {
+     "FieldName": "EXHIBITION PARK HASTINGS STADIUM",
+     "Type": "BASEBALL",
+     "Surface1": "NATURAL TURF",
+     "Lights": "YES"
+    }
+   },
+   {
+    "attributes": {
+     "FieldName": "EXHIBITION PARK SOFTBALL 1",
+     "Type": "JR. SOFTBALL",
+     "Surface1": "NATURAL TURF",
+     "Lights": "YES"
+    }
+   },
+   {
+    "attributes": {
+     "FieldName": "GUELPH LAKE SPORTS FIELDS MULTI-USE 1",
+     "Type": "SR. SOCCER",
+     "Surface1": "NATURAL TURF",
+     "Lights": "YES"
+    }
+   },
+   {
+    "attributes": {
+     "FieldName": "GUELPH LAKE SPORTS FIELDS MULTI-USE 2",
+     "Type": "SR. SOCCER",
+     "Surface1": "NATURAL TURF",
+     "Lights": "YES"
+    }
+   }
+  ]
+ }
+}

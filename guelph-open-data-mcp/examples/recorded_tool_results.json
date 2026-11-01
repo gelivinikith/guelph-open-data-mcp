@@ -1,0 +1,884 @@
+[
+ {
+  "question": "What open data does Guelph publish about trees?",
+  "tool": "search_datasets",
+  "arguments": {
+   "query": "trees",
+   "limit": 5
+  },
+  "result": {
+   "total_matches": 1,
+   "datasets": [
+    {
+     "id": "20b0f47ee4ed421d90b78d91fc220c3e",
+     "title": "Trees",
+     "type": "Feature Service",
+     "summary": null,
+     "description": null,
+     "tags": [
+      "Open Data",
+      "Open Data Catalogue",
+      "Community Services",
+      "environment and nature",
+      "Trees"
+     ],
+     "record_last_updated": "2024-09-24",
+     "license": "Open Data License",
+     "views_recorded": 6203,
+     "service_url": "https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/7",
+     "portal_page": "https://explore.guelph.ca/datasets/20b0f47ee4ed421d90b78d91fc220c3e"
+    }
+   ]
+  },
+  "is_error": false
+ },
+ {
+  "question": "What's in the Trees dataset?",
+  "tool": "describe_dataset",
+  "arguments": {
+   "dataset_id": "20b0f47ee4ed421d90b78d91fc220c3e"
+  },
+  "result": {
+   "dataset": {
+    "id": "20b0f47ee4ed421d90b78d91fc220c3e",
+    "title": "Trees",
+    "type": "Feature Service",
+    "summary": null,
+    "description": null,
+    "tags": [
+     "Open Data",
+     "Open Data Catalogue",
+     "Community Services",
+     "environment and nature",
+     "Trees"
+    ],
+    "record_last_updated": "2024-09-24",
+    "license": "Open Data License",
+    "views_recorded": 6203,
+    "service_url": "https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/7",
+    "portal_page": "https://explore.guelph.ca/datasets/20b0f47ee4ed421d90b78d91fc220c3e"
+   },
+   "metadata_gaps": [
+    "no meaningful description (under 100 characters)",
+    "no summary",
+    "update frequency not stated"
+   ],
+   "layer": {
+    "layer_url": "https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/7",
+    "layer_name": "Trees",
+    "geometry_type": "Point",
+    "max_record_count": 100000,
+    "fields": [
+     {
+      "name": "OBJECTID",
+      "type": "OID",
+      "alias": null
+     },
+     {
+      "name": "SPECIES",
+      "type": "String",
+      "alias": null
+     },
+     {
+      "name": "DBH",
+      "type": "Integer",
+      "alias": null
+     },
+     {
+      "name": "OWNER",
+      "type": "String",
+      "alias": null
+     },
+     {
+      "name": "DT_PLANTED",
+      "type": "Date",
+      "alias": "DATE PLANTED"
+     },
+     {
+      "name": "STREETNO",
+      "type": "String",
+      "alias": "Closest Address House Number"
+     },
+     {
+      "name": "STREETNAME",
+      "type": "String",
+      "alias": "Closest Address Street"
+     },
+     {
+      "name": "STREET",
+      "type": "String",
+      "alias": "Closest Street"
+     },
+     {
+      "name": "TREE_STATUS",
+      "type": "String",
+      "alias": "Tree Status"
+     },
+     {
+      "name": "ASSET_ID",
+      "type": "String",
+      "alias": "Asset ID "
+     },
+     {
+      "name": "LOCATION_ID_DESCRIPTION",
+      "type": "String",
+      "alias": "Location Description "
+     },
+     {
+      "name": "UTM_X",
+      "type": "Double",
+      "alias": "UTM X Coordinate "
+     },
+     {
+      "name": "UTM_Y",
+      "type": "Double",
+      "alias": "UTM Y Coordinate "
+     },
+     {
+      "name": "LAT",
+      "type": "Double",
+      "alias": "Latitude "
+     },
+     {
+      "name": "LONG",
+      "type": "Double",
+      "alias": "Longitude "
+     },
+     {
+      "name": "SPECIES_ID",
+      "type": "Integer",
+      "alias": null
+     },
+     {
+      "name": "GENUS",
+      "type": "String",
+      "alias": null
+     },
+     {
+      "name": "SPECIES_SCIENTIFIC",
+      "type": "String",
+      "alias": null
+     },
+     {
+      "name": "SPECIES_COMMON",
+      "type": "String",
+      "alias": null
+     },
+     {
+      "name": "GlobalID",
+      "type": "GlobalID",
+      "alias": null
+     }
+    ]
+   },
+   "feature_count": 58024,
+   "service_status": "ok",
+   "profile": {
+    "records_sampled": 100,
+    "mostly_empty_fields": [
+     "DT_PLANTED (85% empty)"
+    ],
+    "example_record": {
+     "OBJECTID": 1,
+     "SPECIES": "QUERCUS RUBRA (RED OAK)",
+     "DBH": 5,
+     "OWNER": "CITY",
+     "DT_PLANTED": "2014-09-26",
+     "STREETNO": "133",
+     "STREETNAME": "CLAIRFIELDS DR W",
+     "STREET": null,
+     "TREE_STATUS": "ACTIVE",
+     "ASSET_ID": "FT10001",
+     "LOCATION_ID_DESCRIPTION": "133 CLAIRFIELDS DR W",
+     "UTM_X": 564652.3614,
+     "UTM_Y": 4816152.6924,
+     "LAT": 43.495496,
+     "LONG": -80.200349,
+     "SPECIES_ID": 1151,
+     "GENUS": "QUERCUS",
+     "SPECIES_SCIENTIFIC": "QUERCUS RUBRA",
+     "SPECIES_COMMON": "RED OAK"
+    }
+   }
+  },
+  "is_error": false
+ },
+ {
+  "question": "Who owns Guelph's mapped trees?",
+  "tool": "count_by_category",
+  "arguments": {
+   "dataset_id": "20b0f47ee4ed421d90b78d91fc220c3e",
+   "field": "OWNER",
+   "top": 10
+  },
+  "result": {
+   "dataset": "Trees",
+   "portal_page": "https://explore.guelph.ca/datasets/20b0f47ee4ed421d90b78d91fc220c3e",
+   "where": "1=1",
+   "field": "OWNER",
+   "total_features": 58024,
+   "distinct_values": 4,
+   "top": [
+    {
+     "value": "CITY",
+     "count": 32717
+    },
+    {
+     "value": "PRIVATE",
+     "count": 14744
+    },
+    {
+     "value": "BOUNDARY",
+     "count": 10326
+    },
+    {
+     "value": "UNKNOWN",
+     "count": 237
+    }
+   ],
+   "remaining_count": 0
+  },
+  "is_error": false
+ },
+ {
+  "question": "What do we know about each hydrant?",
+  "tool": "describe_dataset",
+  "arguments": {
+   "dataset_id": "487caa7b670c4f8b95e77e338dc621fc"
+  },
+  "result": {
+   "dataset": {
+    "id": "487caa7b670c4f8b95e77e338dc621fc",
+    "title": "Hydrants",
+    "type": "Feature Layer",
+    "summary": null,
+    "description": null,
+    "tags": [
+     "Open Data",
+     "Open Data Catalogue",
+     "Infrastructure"
+    ],
+    "record_last_updated": "2024-09-24",
+    "license": "Open Data License",
+    "views_recorded": 7,
+    "service_url": "https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData2/FeatureServer/3",
+    "portal_page": "https://explore.guelph.ca/datasets/487caa7b670c4f8b95e77e338dc621fc"
+   },
+   "metadata_gaps": [
+    "no meaningful description (under 100 characters)",
+    "no summary",
+    "update frequency not stated"
+   ],
+   "layer": {
+    "layer_url": "https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData2/FeatureServer/3",
+    "layer_name": "Hydrants",
+    "geometry_type": "Point",
+    "max_record_count": 1000,
+    "fields": [
+     {
+      "name": "OBJECTID",
+      "type": "OID",
+      "alias": null
+     },
+     {
+      "name": "HYDRANTID",
+      "type": "Integer",
+      "alias": "Hydrant ID"
+     },
+     {
+      "name": "LOCATIONID",
+      "type": "String",
+      "alias": "Location ID"
+     },
+     {
+      "name": "MODEL",
+      "type": "String",
+      "alias": "Model"
+     },
+     {
+      "name": "GlobalID",
+      "type": "GlobalID",
+      "alias": null
+     }
+    ]
+   },
+   "feature_count": 3545,
+   "service_status": "ok",
+   "profile": {
+    "records_sampled": 100,
+    "mostly_empty_fields": [
+     "MODEL (96% empty)"
+    ],
+    "example_record": {
+     "OBJECTID": 1,
+     "HYDRANTID": null,
+     "LOCATIONID": null,
+     "MODEL": null
+    }
+   }
+  },
+  "is_error": false
+ },
+ {
+  "question": "How are fire hydrants spread across the wards?",
+  "tool": "count_by_ward",
+  "arguments": {
+   "dataset_id": "487caa7b670c4f8b95e77e338dc621fc"
+  },
+  "result": {
+   "dataset": "Hydrants",
+   "portal_page": "https://explore.guelph.ca/datasets/487caa7b670c4f8b95e77e338dc621fc",
+   "where": "1=1",
+   "wards": [
+    {
+     "ward": "1",
+     "ward_name": "St. Patrick's",
+     "count": 571,
+     "population_2022": 25121,
+     "per_1000_residents": 22.73
+    },
+    {
+     "ward": "2",
+     "ward_name": "St. George's",
+     "count": 510,
+     "population_2022": 25984,
+     "per_1000_residents": 19.63
+    },
+    {
+     "ward": "3",
+     "ward_name": "St. John's",
+     "count": 387,
+     "population_2022": 23995,
+     "per_1000_residents": 16.13
+    },
+    {
+     "ward": "4",
+     "ward_name": "St. David's",
+     "count": 558,
+     "population_2022": 22950,
+     "per_1000_residents": 24.31
+    },
+    {
+     "ward": "5",
+     "ward_name": "St. Andrew's",
+     "count": 712,
+     "population_2022": 23623,
+     "per_1000_residents": 30.14
+    },
+    {
+     "ward": "6",
+     "ward_name": "St. James'",
+     "count": 799,
+     "population_2022": 28749,
+     "per_1000_residents": 27.79
+    }
+   ],
+   "total_features": 3545,
+   "sum_across_wards": 3537,
+   "note": "A feature that crosses a ward boundary (a trail, a road) is counted in every ward it touches, so the ward counts can add up to more than the total. Points outside all ward boundaries are not counted in any ward."
+  },
+  "is_error": false
+ },
+ {
+  "question": "How many bus stops does each ward have?",
+  "tool": "count_by_ward",
+  "arguments": {
+   "dataset_id": "33521d6003a641c58e2e24ce5c4a9f02"
+  },
+  "result": {
+   "dataset": "Bus Stops",
+   "portal_page": "https://explore.guelph.ca/datasets/33521d6003a641c58e2e24ce5c4a9f02",
+   "where": "1=1",
+   "wards": [
+    {
+     "ward": "1",
+     "ward_name": "St. Patrick's",
+     "count": 61,
+     "population_2022": 25121,
+     "per_1000_residents": 2.43
+    },
+    {
+     "ward": "2",
+     "ward_name": "St. George's",
+     "count": 124,
+     "population_2022": 25984,
+     "per_1000_residents": 4.77
+    },
+    {
+     "ward": "3",
+     "ward_name": "St. John's",
+     "count": 110,
+     "population_2022": 23995,
+     "per_1000_residents": 4.58
+    },
+    {
+     "ward": "4",
+     "ward_name": "St. David's",
+     "count": 93,
+     "population_2022": 22950,
+     "per_1000_residents": 4.05
+    },
+    {
+     "ward": "5",
+     "ward_name": "St. Andrew's",
+     "count": 127,
+     "population_2022": 23623,
+     "per_1000_residents": 5.38
+    },
+    {
+     "ward": "6",
+     "ward_name": "St. James'",
+     "count": 136,
+     "population_2022": 28749,
+     "per_1000_residents": 4.73
+    }
+   ],
+   "total_features": 651,
+   "sum_across_wards": 651,
+   "note": "A feature that crosses a ward boundary (a trail, a road) is counted in every ward it touches, so the ward counts can add up to more than the total. Points outside all ward boundaries are not counted in any ward."
+  },
+  "is_error": false
+ },
+ {
+  "question": "What kinds of sports fields does the city have?",
+  "tool": "count_by_category",
+  "arguments": {
+   "dataset_id": "9016985e1ce54c63858a8570742e1c5b",
+   "field": "Type",
+   "top": 10
+  },
+  "result": {
+   "dataset": "Sports Fields",
+   "portal_page": "https://explore.guelph.ca/datasets/9016985e1ce54c63858a8570742e1c5b",
+   "where": "1=1",
+   "field": "Type",
+   "total_features": 123,
+   "distinct_values": 11,
+   "top": [
+    {
+     "value": "MINI SOCCER",
+     "count": 31
+    },
+    {
+     "value": "SR. SOCCER",
+     "count": 24
+    },
+    {
+     "value": "SR. SOFTBALL",
+     "count": 21
+    },
+    {
+     "value": "JR. SOFTBALL",
+     "count": 16
+    },
+    {
+     "value": "HARDBALL",
+     "count": 13
+    },
+    {
+     "value": "JR. SOCCER",
+     "count": 8
+    },
+    {
+     "value": "CRICKET",
+     "count": 3
+    },
+    {
+     "value": "FOOTBALL",
+     "count": 3
+    },
+    {
+     "value": "DISC GOLF",
+     "count": 2
+    },
+    {
+     "value": "BASEBALL",
+     "count": 1
+    }
+   ],
+   "remaining_count": 1
+  },
+  "is_error": false
+ },
+ {
+  "question": "Which sports fields have lights?",
+  "tool": "query_dataset",
+  "arguments": {
+   "dataset_id": "9016985e1ce54c63858a8570742e1c5b",
+   "where": "Lights = 'Yes'",
+   "fields": "FieldName,Type,Surface1,Lights",
+   "limit": 10,
+   "order_by": "FieldName"
+  },
+  "result": {
+   "dataset": "Sports Fields",
+   "portal_page": "https://explore.guelph.ca/datasets/9016985e1ce54c63858a8570742e1c5b",
+   "where": "Lights = 'Yes'",
+   "records_matching": 20,
+   "records_returned": 10,
+   "records": [
+    {
+     "FieldName": "CENTENNIAL PARK HARDBALL 8",
+     "Type": "HARDBALL",
+     "Surface1": "NATURAL TURF",
+     "Lights": "YES"
+    },
+    {
+     "FieldName": "CENTENNIAL PARK THE BOWL",
+     "Type": "SR. SOCCER",
+     "Surface1": "NATURAL TURF",
+     "Lights": "YES"
+    },
+    {
+     "FieldName": "EASTVIEW COMMUNITY PARK FOOTBALL 1",
+     "Type": "FOOTBALL",
+     "Surface1": "NATURAL TURF",
+     "Lights": "YES"
+    },
+    {
+     "FieldName": "EASTVIEW COMMUNITY PARK FOOTBALL 2",
+     "Type": "FOOTBALL",
+     "Surface1": "NATURAL TURF",
+     "Lights": "YES"
+    },
+    {
+     "FieldName": "EASTVIEW COMMUNITY PARK SOCCER 3",
+     "Type": "SR. SOCCER",
+     "Surface1": "NATURAL TURF",
+     "Lights": "YES"
+    },
+    {
+     "FieldName": "EASTVIEW COMMUNITY PARK SOCCER 4",
+     "Type": "SR. SOCCER",
+     "Surface1": "NATURAL TURF",
+     "Lights": "YES"
+    },
+    {
+     "FieldName": "EXHIBITION PARK HASTINGS STADIUM",
+     "Type": "BASEBALL",
+     "Surface1": "NATURAL TURF",
+     "Lights": "YES"
+    },
+    {
+     "FieldName": "EXHIBITION PARK SOFTBALL 1",
+     "Type": "JR. SOFTBALL",
+     "Surface1": "NATURAL TURF",
+     "Lights": "YES"
+    },
+    {
+     "FieldName": "GUELPH LAKE SPORTS FIELDS MULTI-USE 1",
+     "Type": "SR. SOCCER",
+     "Surface1": "NATURAL TURF",
+     "Lights": "YES"
+    },
+    {
+     "FieldName": "GUELPH LAKE SPORTS FIELDS MULTI-USE 2",
+     "Type": "SR. SOCCER",
+     "Surface1": "NATURAL TURF",
+     "Lights": "YES"
+    }
+   ]
+  },
+  "is_error": false
+ },
+ {
+  "question": "Can I map the wildlife gardens?",
+  "tool": "describe_dataset",
+  "arguments": {
+   "dataset_id": "4bfd2201cc114ef4be910a3352454169"
+  },
+  "result": {
+   "dataset": {
+    "id": "4bfd2201cc114ef4be910a3352454169",
+    "title": "Wildlife Gardens",
+    "type": "Feature Layer",
+    "summary": null,
+    "description": null,
+    "tags": [
+     "Open Data",
+     "Open Data Catalogue",
+     "Community Services"
+    ],
+    "record_last_updated": "2024-09-24",
+    "license": "Open Data License",
+    "views_recorded": 1975,
+    "service_url": "https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/25",
+    "portal_page": "https://explore.guelph.ca/datasets/4bfd2201cc114ef4be910a3352454169"
+   },
+   "metadata_gaps": [
+    "no meaningful description (under 100 characters)",
+    "no summary",
+    "update frequency not stated"
+   ],
+   "service_status": "unavailable: The map layer behind 'Wildlife Gardens' is not reachable (404 Layer not found). The catalog record still exists at https://explore.guelph.ca/datasets/4bfd2201cc114ef4be910a3352454169."
+  },
+  "is_error": false
+ },
+ {
+  "question": "How have police calls for service changed over the years?",
+  "tool": "police_calls_summary",
+  "arguments": {
+   "group_by": "year"
+  },
+  "result": {
+   "group_by": "year",
+   "metric": "calls",
+   "filters": {
+    "years": [
+     2014,
+     2025
+    ],
+    "call_type_contains": null,
+    "street_contains": null
+   },
+   "total_calls_matching": 877605,
+   "groups": [
+    {
+     "value": 2014,
+     "calls": 63981,
+     "share_pct": 7.3
+    },
+    {
+     "value": 2015,
+     "calls": 61572,
+     "share_pct": 7.0
+    },
+    {
+     "value": 2016,
+     "calls": 63198,
+     "share_pct": 7.2
+    },
+    {
+     "value": 2017,
+     "calls": 67827,
+     "share_pct": 7.7
+    },
+    {
+     "value": 2018,
+     "calls": 72108,
+     "share_pct": 8.2
+    },
+    {
+     "value": 2019,
+     "calls": 75213,
+     "share_pct": 8.6
+    },
+    {
+     "value": 2020,
+     "calls": 72790,
+     "share_pct": 8.3
+    },
+    {
+     "value": 2021,
+     "calls": 73385,
+     "share_pct": 8.4
+    },
+    {
+     "value": 2022,
+     "calls": 77920,
+     "share_pct": 8.9
+    },
+    {
+     "value": 2023,
+     "calls": 84464,
+     "share_pct": 9.6
+    },
+    {
+     "value": 2024,
+     "calls": 80085,
+     "share_pct": 9.1
+    },
+    {
+     "value": 2025,
+     "calls": 85062,
+     "share_pct": 9.7
+    }
+   ],
+   "groups_not_shown": 0,
+   "notes": [
+    "Source: Guelph Police Service open data (https://www.guelphpolice.ca/about-gps/open-data/), 12 yearly files combined into one table. These are calls for service, not confirmed crimes; the police note that major crimes under investigation or before the courts are not included.",
+    "Addresses are published at street level only (no house numbers).",
+    "2014 has no occurrence number, city, division, disposition or time-received fields.",
+    "call_type uses DispatchTypeNormalized: 2017-2021 files prefix about 12,000-13,000 calls a year with '0-' (meaning not documented); the prefix is removed so categories line up across years.",
+    "Data use falls under the City of Guelph Open Government Licence."
+   ]
+  },
+  "is_error": false
+ },
+ {
+  "question": "What were the most common police call types in 2025?",
+  "tool": "police_calls_summary",
+  "arguments": {
+   "group_by": "call_type",
+   "year_from": 2025,
+   "year_to": 2025,
+   "top": 10
+  },
+  "result": {
+   "group_by": "call_type",
+   "metric": "calls",
+   "filters": {
+    "years": [
+     2025,
+     2025
+    ],
+    "call_type_contains": null,
+    "street_contains": null
+   },
+   "total_calls_matching": 85062,
+   "groups": [
+    {
+     "value": "FILED 9-1-1- CALL",
+     "calls": 14744,
+     "share_pct": 17.3
+    },
+    {
+     "value": "ADMINISTRATIVE NOTICE (9-1-1 CALL)",
+     "calls": 14684,
+     "share_pct": 17.3
+    },
+    {
+     "value": "VEHICLE STOP",
+     "calls": 8848,
+     "share_pct": 10.4
+    },
+    {
+     "value": "UNKNOWN CALL REQUIRING POLICE ASSISTANCE",
+     "calls": 4581,
+     "share_pct": 5.4
+    },
+    {
+     "value": "COMPASSIONATE TO LOCATE",
+     "calls": 3796,
+     "share_pct": 4.5
+    },
+    {
+     "value": "PROACTIVE INITIATIVE/PROJECT",
+     "calls": 3281,
+     "share_pct": 3.9
+    },
+    {
+     "value": "ADMINISTRATIVE/ROUTINE DETAIL",
+     "calls": 2262,
+     "share_pct": 2.7
+    },
+    {
+     "value": "UNWANTED PERSON",
+     "calls": 2072,
+     "share_pct": 2.4
+    },
+    {
+     "value": "BYLAW COMPLAINT",
+     "calls": 2033,
+     "share_pct": 2.4
+    },
+    {
+     "value": "SUSPICIOUS PERSON",
+     "calls": 2003,
+     "share_pct": 2.4
+    }
+   ],
+   "groups_not_shown": 95,
+   "notes": [
+    "Source: Guelph Police Service open data (https://www.guelphpolice.ca/about-gps/open-data/), 12 yearly files combined into one table. These are calls for service, not confirmed crimes; the police note that major crimes under investigation or before the courts are not included.",
+    "Addresses are published at street level only (no house numbers).",
+    "2014 has no occurrence number, city, division, disposition or time-received fields.",
+    "call_type uses DispatchTypeNormalized: 2017-2021 files prefix about 12,000-13,000 calls a year with '0-' (meaning not documented); the prefix is removed so categories line up across years.",
+    "Data use falls under the City of Guelph Open Government Licence."
+   ]
+  },
+  "is_error": false
+ },
+ {
+  "question": "When do noise complaints peak?",
+  "tool": "police_calls_summary",
+  "arguments": {
+   "group_by": "month_of_year",
+   "call_type_contains": "NOISE"
+  },
+  "result": {
+   "group_by": "month_of_year",
+   "metric": "calls",
+   "filters": {
+    "years": [
+     2014,
+     2025
+    ],
+    "call_type_contains": "NOISE",
+    "street_contains": null
+   },
+   "total_calls_matching": 24362,
+   "groups": [
+    {
+     "value": "January",
+     "calls": 1528,
+     "share_pct": 6.3
+    },
+    {
+     "value": "February",
+     "calls": 1188,
+     "share_pct": 4.9
+    },
+    {
+     "value": "March",
+     "calls": 1796,
+     "share_pct": 7.4
+    },
+    {
+     "value": "April",
+     "calls": 1881,
+     "share_pct": 7.7
+    },
+    {
+     "value": "May",
+     "calls": 2034,
+     "share_pct": 8.3
+    },
+    {
+     "value": "June",
+     "calls": 2136,
+     "share_pct": 8.8
+    },
+    {
+     "value": "July",
+     "calls": 2061,
+     "share_pct": 8.5
+    },
+    {
+     "value": "August",
+     "calls": 2114,
+     "share_pct": 8.7
+    },
+    {
+     "value": "September",
+     "calls": 4105,
+     "share_pct": 16.9
+    },
+    {
+     "value": "October",
+     "calls": 2488,
+     "share_pct": 10.2
+    },
+    {
+     "value": "November",
+     "calls": 1723,
+     "share_pct": 7.1
+    },
+    {
+     "value": "December",
+     "calls": 1308,
+     "share_pct": 5.4
+    }
+   ],
+   "groups_not_shown": 0,
+   "notes": [
+    "Source: Guelph Police Service open data (https://www.guelphpolice.ca/about-gps/open-data/), 12 yearly files combined into one table. These are calls for service, not confirmed crimes; the police note that major crimes under investigation or before the courts are not included.",
+    "Addresses are published at street level only (no house numbers).",
+    "2014 has no occurrence number, city, division, disposition or time-received fields.",
+    "call_type uses DispatchTypeNormalized: 2017-2021 files prefix about 12,000-13,000 calls a year with '0-' (meaning not documented); the prefix is removed so categories line up across years.",
+    "Data use falls under the City of Guelph Open Government Licence."
+   ]
+  },
+  "is_error": false
+ }
+]
